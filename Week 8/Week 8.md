@@ -15,5 +15,5 @@ end_date: 2026-11-29
 - [Wednesday, November 25 research](Sources/2026-11-25-wed.md)
 - [Friday, November 27 research](Sources/2026-11-27-fri.md)
 
-Newsletter draft: pending Sunday editorial preparation.
+- [Newsletter Draft](Newsletter%20Draft.md) (awaiting human review)
 <!-- WEEK FILES END -->
