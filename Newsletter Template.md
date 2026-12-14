@@ -19,6 +19,7 @@ This is the central template for writing weekly AI newsletters. Each week has it
 - [Week 8 · November 23–29, 2026](Week%208/Week%208.md)
 - [Week 9 · November 30–December 6, 2026](Week%209/Week%209.md)
 - [Week 10 · December 7–13, 2026](Week%2010/Week%2010.md)
+- [Week 11 · December 14–20, 2026](Week%2011/Week%2011.md)
 <!-- WEEKS END -->
 
 ## Newsletter writing format
