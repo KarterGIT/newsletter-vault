@@ -17,5 +17,5 @@ end_date: 2026-12-20
 
 - [Friday, December 18 research](Sources/2026-12-18-fri.md)
 
-- Newsletter draft: pending Sunday
+- [Newsletter draft](Newsletter%20Draft.md)
 <!-- WEEK FILES END -->
