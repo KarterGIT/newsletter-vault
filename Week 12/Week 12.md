@@ -10,6 +10,7 @@ project_week: 12
 <!-- WEEK FILES START -->
 ## Research
 - [Monday, December 21](Sources/2026-12-21-mon.md)
+- [Wednesday, December 23](Sources/2026-12-23-wed.md)
 
 ## Draft
 Pending Sunday, December 27.
